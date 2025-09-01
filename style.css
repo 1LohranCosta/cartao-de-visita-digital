@@ -1,0 +1,160 @@
+/* --- ESTILOS GERAIS E DO CORPO DA PÁGINA --- */
+body {
+    font-family: Arial, sans-serif;
+    background-image: linear-gradient(45deg, #000814, #003566);
+    background-color: #000814; /* Cor de fallback */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+    box-sizing: border-box; 
+}
+
+/* --- CONTAINER PRINCIPAL DO CARTÃO --- */
+.cartao-visita {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    max-width: 380px;
+    width: 100%;
+    animation: fadeIn 0.8s ease-out;
+}
+
+/* Animação de entrada */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* --- ELEMENTOS DENTRO DO CARTÃO --- */
+.cartao-visita img {
+    border-radius: 50%;
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    object-position: 10% 90%; /* Ajuste fino da posição da imagem de altura*/
+    border: 5px solid #ffffff;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+    margin-bottom: 15px;
+}
+
+.cartao-visita h1 {
+    font-size: 2em;
+    color: #333;
+    margin: 10px 0 5px 0;
+}
+
+.cartao-visita h2 {
+    font-size: 1.1em;
+    color: #003566;
+    margin: 0 0 15px 0;
+    font-weight: normal;
+}
+
+.cartao-visita .bio {
+    color: #555;
+    font-size: 1em;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+/* --- SEÇÃO DE HABILIDADES --- */
+.habilidades {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 25px;
+}
+
+.habilidades span {
+    background-color: #eef2f7;
+    color: #003566;
+    padding: 6px 12px;
+    border-radius: 15px;
+    font-size: 0.9em;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.habilidades span:hover {
+    background-color: #003566;
+    color: #ffffff;
+    transform: scale(1.05);
+}
+
+/* --- LINKS E BOTÕES --- */
+.links-sociais {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 15px 0;
+}
+
+.links-sociais li {
+    margin-bottom: 10px;
+}
+
+.links-sociais a {
+    display: block;
+    background-color: #f1f5f9;
+    color: #333;
+    padding: 12px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.links-sociais a:hover {
+    background-color: #003566;
+    color: white;
+    transform: translateY(-3px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.links-sociais a i {
+    margin-right: 10px;
+}
+
+.botao-instagram {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%,#d6249f 60%,#285AEB 90%);
+    color: white;
+    padding: 12px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    margin-bottom: 15px;
+}
+
+.botao-instagram:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.botao-instagram i {
+    font-size: 1.2em;
+    margin-right: 10px;
+}
+
+.localizacao {
+    font-size: 0.9em;
+    color: #777;
+}
+
+.localizacao i {
+    margin-right: 5px;
+}
